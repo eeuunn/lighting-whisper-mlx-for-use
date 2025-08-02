@@ -175,7 +175,7 @@ whisper = LightningWhisperMLX(
 
 - [OpenAI Whisper](https://github.com/openai/whisper) - 음성 인식 모델
 - [MLX](https://github.com/ml-explore/mlx) - Apple Silicon 최적화 프레임워크
-- [Lightning Whisper MLX](https://github.com/robertguetzkow/lightning-whisper-mlx) - MLX 포팅
+- [Lightning Whisper MLX](https://mustafaaljadery.github.io/lightning-whisper-mlx/?utm_source=pytorchkr&ref=pytorchkr) - MLX 포팅
 
 ---
 
