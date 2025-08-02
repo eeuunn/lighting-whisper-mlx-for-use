@@ -1,0 +1,4 @@
+lightning-whisper-mlx
+numpy
+librosa
+soundfile 
